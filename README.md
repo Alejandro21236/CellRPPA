@@ -106,6 +106,19 @@ This code assumes access to:
 All datasets used in the associated study are **public and anonymized**.
 
 ---
+**Mydataset.py**
+This script constructs a slide-level dataset by aligning whole-slide images with precomputed embedding files. Given a CSV containing case identifiers and slide filenames, it locates corresponding .npy embedding files using filename prefixes, filters out samples without available embeddings, and outputs a cleaned dataset with explicit embedding file references. The script enforces patient-level consistency and is intended as a preprocessing step prior to model training or cross-validation.
+
+Key functions
+
+Matches WSI filenames to embedding files using shared prefixes
+
+Removes samples without valid embeddings
+
+Produces a standardized CSV for downstream modeling
+
+**Folds2.py**
+Creates the folds for model eval.
 
 ## Notes on Reproducibility
 
