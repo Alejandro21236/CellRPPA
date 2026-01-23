@@ -95,7 +95,8 @@ Includes:
 Paths are **environment-specific** and must be edited before use.
 
 ---
-
+### ' SUS.R'
+GO and KEGG analysis.
 ## Data Requirements
 
 This code assumes access to:
